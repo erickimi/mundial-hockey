@@ -1,5 +1,5 @@
 // Guarda el juego en el dispositivo para que abra sin internet.
-const CACHE = 'mundial-hockey-v2';
+const CACHE = 'mundial-hockey-v3';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 const FONTS = 'https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap';
 
